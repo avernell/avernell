@@ -1,5 +1,5 @@
-# hi ^_^
+# hi :3
 
 i make things work better.
 
-at least in theory.
+sometimes they even work.
